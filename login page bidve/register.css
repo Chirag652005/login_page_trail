@@ -1,0 +1,76 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h1 {
+    color: red;
+    font-size: 2.5rem; /* better than px */
+    text-align: center;
+    margin: 20px 0;
+}
+
+.textarea {
+    background-color: pink;
+    text-align: center;
+    padding: 20px;
+    margin: 10px auto;
+    width: 60%; /* better for desktop */
+    max-width: 800px;
+    border-radius: 10px;
+}
+
+#not {
+    color: aqua;
+    background-color: blueviolet;
+    text-align: center;
+    padding: 15px;
+    margin: 10px auto;
+    width: 60%;
+    max-width: 800px;
+    border-radius: 10px;
+}
+
+.morework {
+    color: cadetblue;
+    text-align: center;
+    margin-top: 10px;
+}
+
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2rem;
+    }
+
+    .textarea,
+    #not {
+        width: 80%;
+        padding: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    h1 {
+        font-size: 1.5rem;
+    }
+
+    .textarea,
+    #not {
+        width: 95%;
+        padding: 12px;
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 320px) {
+    h1 {
+        font-size: 1.2rem;
+    }
+
+    .textarea,
+    #not {
+        padding: 10px;
+        font-size: 0.8rem;
+    }
+}
